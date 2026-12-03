@@ -8,7 +8,7 @@ are ignored.
 
 | Experiment | Question | Result |
 | --- | --- | --- |
-| [Taskforge artifact completion](experiments/2026-12-02-taskforge-artifact-completion/) | Can small generated environments reproduce missing submissions and poor stopping behavior? | 5,000/5,000 training references pass; 30,000 invalid-submission checks rejected; 48/48 harness controls pass. Original 60-task model evaluation: Mochi 53/60 correct artifacts, 40/60 clean completions; DeepSeek V4.1 Flash 60/60 on both. |
+| [RL data for BixBench artifact-completion failures](experiments/2026-12-02-taskforge-artifact-completion/) | Can small generated environments reproduce missing submissions and poor stopping behavior seen on BixBench? | 5,000/5,000 training references pass; 30,000 invalid-submission checks rejected; 48/48 harness controls pass. Original 60-task model evaluation: Mochi 53/60 correct artifacts, 40/60 clean completions; DeepSeek V4.1 Flash 60/60 on both. |
 
 See [experiment conventions](experiments/README.md) when adding an experiment.
 The existing Apache-2.0 license applies to this repository.

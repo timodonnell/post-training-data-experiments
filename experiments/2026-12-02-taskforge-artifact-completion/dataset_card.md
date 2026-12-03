@@ -1,5 +1,6 @@
 ---
 license: apache-2.0
+pretty_name: RL data for BixBench artifact-completion failures
 language:
 - en
 task_categories:
@@ -23,7 +24,13 @@ configs:
     path: data/evaluation.parquet
 ---
 
-# Taskforge artifact completion
+# RL data for BixBench artifact-completion failures
+
+Synthetic Taskforge environments targeting missing answer-file submissions and
+related tool-use and stopping problems observed in Mochi's BixBench traces.
+They contain no BixBench benchmark examples. Improvement on BixBench after RL
+has not been measured. The published repository keeps its `timodonnell/taskforge-artifact-completion`
+ID, and task IDs remain unchanged.
 
 5,000 executable training environments plus 66 frozen diagnostic environments
 for teaching a coding agent to compute an answer and save it to the required file.

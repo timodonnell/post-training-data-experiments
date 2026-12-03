@@ -1,4 +1,13 @@
-# Taskforge artifact completion
+# RL data for BixBench artifact-completion failures
+
+These synthetic Taskforge environments target missing answer-file submissions
+and related tool-use and stopping problems observed in Mochi's BixBench traces.
+They isolate those behaviors in small executable tasks. They contain no BixBench
+benchmark examples, and improvement on BixBench after RL has not been measured.
+
+The dataset keeps its published `timodonnell/taskforge-artifact-completion`
+repository ID, task IDs, and pinned data revision so existing runs remain
+reproducible. The descriptive name identifies its BixBench motivation.
 
 The current release contains **5,000 validated training environments**, plus the
 unchanged six calibration and 60 evaluation environments. The training set
