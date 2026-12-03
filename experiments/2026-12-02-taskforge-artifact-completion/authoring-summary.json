@@ -1,0 +1,136 @@
+{
+  "scope": "Original generator authoring; the 5,000-instance expansion made no model calls.",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "temperature": 0.6,
+  "max_tokens": 16000,
+  "reasoning_enabled": false,
+  "data_collection": "deny",
+  "initial_calls": 6,
+  "repair_calls": 5,
+  "total_calls": 11,
+  "prompt_source": "build.py:PROMPT",
+  "brief_source": "briefs.py:FAMILIES",
+  "calls": [
+    {
+      "family": "commit_result",
+      "call": 1,
+      "kind": "initial",
+      "request_sha256": "89d1d85f38583e7ba45383009363ec7203e63a26f22a53f753ac6c71e0439bf0",
+      "response_sha256": "b842021635ff3d0576d45fc2f5be9fe98ee5c73e770e1302948b6f062fb8bd12",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 3,
+      "repair_reason": null,
+      "source_sha256": "51feb747ecc72faa937e2b88e9f95d5a603e5aae5b4642f3ade0d5484fe76083"
+    },
+    {
+      "family": "commit_result",
+      "call": 2,
+      "kind": "repair",
+      "request_sha256": "7980a75916265dc4c6eac48c14e7b7bc200db676350db70d8c6fc0dcb08bfb6f",
+      "response_sha256": "4ba655b795b68eacf2bdb1eb4cb726ddd2fa22dc153f7fa90853aa99e1ea872a",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 5,
+      "repair_reason": "The generator changed the required result.json input filename; independent oracle raised KeyError.",
+      "source_sha256": "1cb5cc5efff2c7307d863b77e80b65051ca145dd529c4307f01f2063f90a8bcd"
+    },
+    {
+      "family": "filtered_aggregate",
+      "call": 1,
+      "kind": "initial",
+      "request_sha256": "34881294402d37239584f93d4e8645ab7618d4e9735ffc7b8e4b9c1029782b0d",
+      "response_sha256": "2b449924737075b2e8e70e37257d4aa36a802e705fb221d420a22771a1a617ce",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 3,
+      "repair_reason": null,
+      "source_sha256": "75439a328afe08a503eb34c7e18465befa0147745ae4169ed4bc9c122128aaf5"
+    },
+    {
+      "family": "finish_after_noise",
+      "call": 1,
+      "kind": "initial",
+      "request_sha256": "7cd6b0c1f643221f030918505f11f692760436890a0a4e238d83b0312640bf3a",
+      "response_sha256": "a9f5cb0c73d0bbf612fbca24ce173574adfe462d8c17b891cde9c7320a2c42ab",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 3,
+      "repair_reason": null,
+      "source_sha256": "8d5b415f631e61ecc0e6f9faaefd3f23db8307a0aee351f1a3935d2c9eeb8dd4"
+    },
+    {
+      "family": "quoted_paths",
+      "call": 1,
+      "kind": "initial",
+      "request_sha256": "97ed5e6a98cd6a7288f4541bf64e19c544c3031c472ca19725cdf273dcbd84ac",
+      "response_sha256": "ae3ae1596e85973eb0852113472d7e6f4a609ab101ce6f59edfcbad546d1220f",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 3,
+      "repair_reason": null,
+      "source_sha256": "d35f7ecc979aba81f587280190b4c2945a0100065f1bbe08d8b62046505e08cc"
+    },
+    {
+      "family": "recover_script",
+      "call": 1,
+      "kind": "initial",
+      "request_sha256": "febd137f7a56af8084378042cfe9c04ce8e4e66489cb39f3a6d83d63b9bf49d6",
+      "response_sha256": "8a98d7b08e4a1e0cd9191f4b3a15ef5766066908d4e07e3a84e2b7654216631d",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 3,
+      "repair_reason": null,
+      "source_sha256": "d9e3a72e540b8c770ee50c77e6d1343058ed9d153aa26c36d32b1af290f5e8df"
+    },
+    {
+      "family": "recover_script",
+      "call": 2,
+      "kind": "repair",
+      "request_sha256": "af0971b7baa845eedca19c4b20b6aaf89bbf5455c99228d87c396412fe225ab1",
+      "response_sha256": "8d9c00cda34189aae068ffb1a94212e5bbf3be4445cc8739b51da9e09e059753",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 5,
+      "repair_reason": "Largest absolute reduction and largest proportional reduction selected the same sample.",
+      "source_sha256": "f90c87fa95c407a80178756f8a21d7efad8251865449449a9476059d2fbee401"
+    },
+    {
+      "family": "replace_stale",
+      "call": 1,
+      "kind": "initial",
+      "request_sha256": "fd080dd34ff51a83256422a22fbbfef9dbd74323dd21d270c6139852c3140964",
+      "response_sha256": "19fc7cd1556c33f894ef714f4fa58e3b4f837636556a4a99e960403496af1656",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 3,
+      "repair_reason": null,
+      "source_sha256": "6800383ae0005e876c703a9d68286575c1462b2ada8ea75b7d834751f63ada46"
+    },
+    {
+      "family": "replace_stale",
+      "call": 2,
+      "kind": "repair",
+      "request_sha256": "afdd4c22dd0958d76cf0f0bae5a6ad0f9f5e5f61b3c256774ffd02998c988493",
+      "response_sha256": "9829ff6bf29e5a7295bcfd574fbb96b3937e1e98ba3b538b0e6cebd627222371",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 5,
+      "repair_reason": "Skipping the allowed-ID join accidentally produced the correct answer.",
+      "source_sha256": "2020718d2343b589d9e6cb1da119e2af2dd73f50a7bcf0185d4028266eac673f"
+    },
+    {
+      "family": "replace_stale",
+      "call": 3,
+      "kind": "repair",
+      "request_sha256": "1738982f3f8ee65f9ddebb3911a58a67472c5281890d2e027b8c18ab66529129",
+      "response_sha256": "b6be696d2db4df24e5c7ead1ec0b297e984c82b10c21a8578410bcdce0a175ba",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 5,
+      "repair_reason": "Counting duplicate qualifying rows accidentally produced the correct answer.",
+      "source_sha256": "b9f0e22db5f5bfc793ca9237aa9f85615c6a167bbd9c3da7e3608baa981f09ec"
+    },
+    {
+      "family": "replace_stale",
+      "call": 4,
+      "kind": "repair",
+      "request_sha256": "72e51132e689b3472454d6f9aaa4d677eba5214b78451ffa39187ddda94215ad",
+      "response_sha256": "3e7b43d2da37b2e549897dd4fa5cd8606fbd3eea7e6ed63ab2a58fb2ae10e232",
+      "system_prompt_sha256": "2e3072ce80a30dec219435e5735815e278052f3b7b698b07e7bc8d91392b8b40",
+      "messages": 5,
+      "repair_reason": "Counting duplicate qualifying rows still accidentally produced the correct answer on a later seed.",
+      "source_sha256": "b0fd0a20c81a21d4f4ce306e0c4942915af979e775de7f5f86b5740cb4faae48"
+    }
+  ]
+}

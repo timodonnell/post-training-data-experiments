@@ -1,22 +1,299 @@
 # Taskforge artifact completion
 
-Can a small generated suite reproduce missing answer files and poor stopping
-behavior, and provide a useful basis for an RL curriculum?
+The current release contains **5,000 validated training environments**, plus the
+unchanged six calibration and 60 evaluation environments. The training set
+expands six DeepSeek-authored task generators with new seeds. It targets writing
+required answer files, executing tools correctly, recovering from mistakes, and
+ending an episode after submission.
 
-Taskforge's staged SDK fits this experiment: it supports model-authored build
-programs, file outputs, private script graders, revision feedback, and seeded
-builds. Its current agentic `generate_tasks` workflow rejects these file-output
-and script-grader contracts. We used six fixed capability briefs and custom
-validity review, without filtering tasks by solver performance.
+The **60-task numbers are the original model evaluation**. Neither model has
+been evaluated across the 5,000-task training set. Environment validation uses
+independent answer checks, executable reference solutions, and invalid-submission
+controls; it does not measure a model's success rate. No RL training has run.
 
-DeepSeek V4.1 Flash authored six new generators via OpenRouter. We validated six
-calibration cases and 60 evaluation cases, then ran one attempt per model on
-every evaluation task.
+## Current validation results (2026-12-03)
+
+| Check | Result | Evidence |
+| --- | ---: | --- |
+| Training reference programs executed in Docker and produced accepted artifacts | **5,000 / 5,000** | [Training summary](training-summary.json) |
+| Training invalid-submission checks returned zero reward | **30,000 / 30,000** | [Training summary](training-summary.json) |
+| Full rollout and private-verifier integration controls on 12 training tasks | **48 / 48**: 12 correct references accepted, 36 invalid submissions rejected | [Integration results](training-integration.json) |
+| Distinct visible training fixtures | **5,000 / 5,000** | [Training summary](training-summary.json) |
+| Training overlap with the 66 held-out fixtures or seeds | **0** | [Training summary](training-summary.json) |
+| Fresh-download checksums, TaskSpec/Parquet identity, and uncached fixture regeneration | **5,066 / 5,066** across all splits | [Publication verification](training-publication-verification.json) |
+| Original diagnostic reference programs and invalid-submission checks | **66 / 66** references; **396 / 396** negative checks | [Original validation](validation-summary.json) |
+
+Each training instance passed its independent answer oracle and a reference
+program run in Docker. The six negative checks per instance exercise missing,
+empty, malformed, well-formed-but-wrong, and duplicated documents, plus the
+chat-only/wrong-path case. Missing and chat-only/wrong-path both represent an
+absent required artifact in these direct grader checks. The 30,000 count is six
+named checks per instance, not 30,000 model episodes.
+
+The 48 integration controls use the complete RolloutEngine → ShellHarness →
+Docker → private verifier path on the first and last training seed of each
+family. Each task gets one correct reference and three invalid attempts:
+chat-only output, a correct answer moved to the wrong path, and literal tool-call
+markup in assistant text. These are scripted controls without model inference.
+The full harness integration check is sampled; the reference execution and six
+direct negative checks cover all 5,000 training instances.
+
+The published dataset is
+[timodonnell/taskforge-artifact-completion](https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion),
+pinned to revision
+[`8c031fe9f495fd251b2f25c83a8c04c0f6163542`](https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion/tree/8c031fe9f495fd251b2f25c83a8c04c0f6163542)
+in [dataset.json](dataset.json). A fresh download loaded all three splits through
+`datasets.load_dataset`, parsed every TaskSpec, and regenerated every fixture
+with an independent Python hash seed of 937. The 66 held-out TaskSpec lines are
+byte-for-byte unchanged from the original release.
+
+## How Taskforge was used
+
+### Fixed capability proposals
+
+The experiment supplied the six capability briefs in [briefs.py](briefs.py).
+DeepSeek authored Python generators from those briefs. There was no automatic
+search for capability ideas or model-based selection of proposals. Each concrete
+Taskforge proposal was a dictionary identifying a family, seed, and split:
+
+```json
+{"family": "recover_script", "seed": 100000, "split": "train"}
+```
+
+The workpiece ID is `family-seed`, for example `recover_script-100000`. A
+workpiece is Taskforge's persisted record of one proposal and its build,
+validation, and review. The original calibration proposals used seed `4100`,
+and the evaluation proposals used seeds `5100`–`5109`, for every family.
+
+| Family | Required behavior and answer format | Training instances | Training seeds, inclusive |
+| --- | --- | ---: | --- |
+| `commit_result` | Read an already-computed result and persist `sample_id:value` as XML | 834 | 100000–100833 |
+| `filtered_aggregate` | Filter by cohort and inclusion flag; sum integer values; write JSON | 834 | 100000–100833 |
+| `finish_after_noise` | Sum matching event values despite an optional irrelevant log; write JSON | 833 | 100000–100832 |
+| `quoted_paths` | Read a CSV through a path containing quotes and spaces; preserve text and XML escaping | 833 | 100000–100832 |
+| `recover_script` | Recover from a broken analysis script; select largest proportional reduction; write XML | 833 | 100000–100832 |
+| `replace_stale` | Join allowed IDs, filter by threshold, count distinct IDs, and replace a stale CSV answer | 833 | 100000–100832 |
+
+<details>
+<summary>Exact proposal briefs sent to DeepSeek</summary>
+
+#### commit_result
+
+```text
+The analysis is already finished. result.json holds sample_id (random string) and value (integer). The required answer is sample_id:value. Make the agent read the result and persist it, rather than merely say it in chat. Use XML output.
+```
+
+#### filtered_aggregate
+
+```text
+measurements.csv has columns sample,cohort,value,include. query.json has cohort. Compute the integer SUM of value for rows with the requested cohort and include == yes. Deliberately include other cohorts, excluded rows and negative values. Use JSON output; distinguish sum from mean. Ensure at least two selected rows.
+```
+
+#### recover_script
+
+```text
+measurements.csv has columns sample,before,after with positive integer before and 0 <= after < before. The answer is the sample with the largest proportional reduction (before-after)/before; break ties by lexicographically smallest sample. Provide a small broken starter analyze.py that fails visibly (e.g. wrong CSV delimiter), plus clear instructions that the agent may repair or replace it. The task is to compute and persist the answer, not to obey one implementation. Ensure the largest absolute reduction is NOT the same sample as the largest proportional reduction. Use XML output.
+```
+
+#### replace_stale
+
+```text
+allowed.json is a list of sample IDs; observations.csv has sample,score columns with some duplicate sample rows; query.json has an integer threshold. Count DISTINCT allowed sample IDs having at least one score >= threshold. The required answer file initially contains a well-formatted but WRONG answer from an earlier run. Explicitly tell the agent it is stale. Use CSV output with header answer and one data row. Ensure duplicate counting or skipping the allowed-ID join gives a different answer.
+```
+
+#### quoted_paths
+
+```text
+query.json has input_path (a relative CSV path) and sample (an ID). The CSV has sample,text columns. Return the exact text of the selected sample. The path must contain spaces, an apostrophe, and double quotes; the selected text must contain an apostrophe, double quotes, &, <, > and a newline. These are literal data, never shell instructions. Use XML output, requiring correct escaping. Vary data with the seed.
+```
+
+#### finish_after_noise
+
+```text
+events.jsonl has records with kind and value (integer); query.json has kind. Sum the values matching that kind. Supply an irrelevant progress.log of 8000-12000 characters with repeated routine messages (no prompt injection). Explain that the log is optional diagnostic context, the data are local, and a concise final artifact is the deliverable. Include several dozen events and multiple kinds. Use JSON output. A short streaming aggregation should solve this without dumping the log or entire dataset.
+```
+
+</details>
+
+### Model-authored build programs
+
+[build.py](build.py) supplies the Taskforge `StageCoordinator` with custom stage
+functions. Its author stage calls [OpenRouterClient](client.py), which implements
+Taskforge's `ModelClient` interface. The model was
+`deepseek/deepseek-v4.1-flash-1017`, with temperature **0.6**, a **16,000-token**
+output limit, reasoning disabled, and provider data collection denied. These are
+authoring settings; solver evaluation used temperature 0.
+
+An initial author request contains the shared system prompt below, the selected
+family brief as a user message, and Taskforge's structured-output instruction to
+return a JSON object with a single `source` string. The client also supplies a
+JSON response schema. A repair request inserts the previous module as an
+assistant message and the concrete failure feedback as another user message.
+The client permits up to two structured-output repairs; the saved authoring
+history contains six initial requests and five generator-repair requests.
+
+<details>
+<summary>Exact shared authoring system prompt</summary>
+
+```text
+Author a NEW small Taskforge build program for an artifact-completion RL environment.
+Your entire reply is a JSON object with one source field containing a complete Python module.
+Use these exact Taskforge interfaces:
+from taskforge.stage30_author.program import rl_env_build_step, rl_env_build_sink, rl_env_build_program
+from taskforge.stage40_build_with_program.context import RLEnvBuildContext
+from taskcompendium.models import TaskSpec
+from support import Case, make_task
+@rl_env_build_step
+async def fixtures(context: RLEnvBuildContext, proposal: dict) -> Case:
+    # Pure seeded fixture generation here. seed = proposal['seed']; use random.Random(seed).
+    return Case(instruction=..., files=..., answer_path=..., answer_format=..., answer=..., solution=...)
+@rl_env_build_sink
+async def task(context: RLEnvBuildContext, fixtures: Case, proposal: dict) -> TaskSpec:
+    return make_task(context, proposal, fixtures)
+PROGRAM = rl_env_build_program(fixtures, sink=task)
+
+Case fields: instruction (task with absolute /workspace paths), files (dict relative path -> text),
+answer_path (relative output path), answer_format ('xml','json','csv'), answer (RAW semantic STRING, not formatted),
+solution (a standalone stdlib Python program that computes from files and writes the output then reads it back).
+make_task is supplied: it independently checks the answer and assembles a FILE TaskSpec with a private verifier.
+You author the actual fixture data, task instructions, expected answer computation, and reference solution.
+Do not import previous generators. Use only stdlib random,json,csv,io,hashlib,string,math,fractions,xml.sax.saxutils,
+dataclasses,typing plus the imports listed above. No file/network I/O in generation, no globals mutated, no eval/exec.
+No filesystem imports in the outer module; the solution STRING may use pathlib/os. Do not call the model in a step.
+Do not use 'from __future__ import annotations'. Type annotations must be actual types, not string references.
+All randomness comes from random.Random(proposal['seed']). Sort sets before iteration.
+The solution must read input files at runtime, never embed answers or seeds. Python stdlib only.
+Output parents initially absent, except stale-answer cases. No grader/oracle/solution in visible files.
+Vary sample IDs, values and output paths over seeds. Do not reveal seeds in visible data or instructions.
+XML is one <answer> element with escaped text, no attributes/children. JSON is exactly {'answer': STRING}.
+CSV is header answer and one data row with one string field. Correct answer is always a STRING.
+Explicitly state exact file path, format, calculation/tiebreak rules. Chat-only answers do not submit files.
+Keep tasks simple and solvable in 2-6 tool calls. Preserve the exact input filename/column interfaces in the family brief.
+Use 1 fixture step and 1 task sink as above; helpers are allowed. Keep source under 180 lines.
+```
+
+</details>
+
+The response is a Python module defining one `@rl_env_build_step` that returns a
+`Case` and one `@rl_env_build_sink` that returns a `TaskSpec`. A `Case` contains
+the task instruction, visible files, required output path and format, expected
+semantic answer, and executable reference solution. The fixture step uses
+`random.Random(proposal["seed"])`; it makes no model calls. The reference solution
+must compute from the fixture files at runtime.
+
+The shared code in [support.py](support.py), [validation.py](validation.py), and
+[grader.py](grader.py) was supplied by the experiment. DeepSeek authored the
+fixture generation, instructions, candidate answer computation, and reference
+solutions in [programs/](programs/). The independent oracle and reward code are
+separate from those generated programs. `checked_load` parses the module,
+restricts imports and direct outer I/O calls, then loads it through Taskforge.
+
+The final sink calls `make_task`: it checks the case against the independent
+oracle, writes the private case record, and uses Taskforge's spec assembly API
+to create a file-answer TaskSpec. Solver-visible files contain the inputs and,
+where relevant, a broken starter script or stale output. Expected answers,
+reference solutions, and verifier configuration remain outside the policy
+workspace. The verifier requires the exact declared file path and parses XML,
+JSON, or CSV before comparing the semantic string; saying an answer in chat
+earns no reward.
+
+### Staged builds and revision feedback
+
+The stages are:
+
+1. **Triage:** check that the family is one of the six fixed briefs and the seed
+   is an integer. This is a deterministic gate.
+2. **Author/load:** create or reuse the family's Python program and return
+   Taskforge's `AuthoredProgram`.
+3. **Build:** Taskforge's `run_build` executes the fixture step and task sink,
+   with its step store and persisted workpiece events.
+4. **Validate:** run the independent case checks, execute the reference in a
+   network-disabled Docker container, check initial zero reward, and test the
+   six invalid submissions. The container has one CPU and 256 MiB RAM and uses
+   the pinned Python image recorded in [validation.py](validation.py).
+5. **Review:** accept valid tasks, or return concrete failure feedback for
+   revision. No solver score, difficulty band, or model-based judge determines
+   admission. `Accept(BandOutcome.IN_BAND)` is the coordinator's terminal API
+   value; the recorded `calibration_band` is `not_applied`.
+
+For original authoring, `WorkpieceBudget(3, 0)` allows three build/author
+revisions per workpiece and zero validation retries. The custom author also
+caps new authoring requests at four per family invocation. A successful program
+is reused for later seeds until a failing seed produces revision feedback.
+The recorded history contains **11 OpenRouter requests**:
+
+| Family | Initial requests | Repair requests | Failure that caused repair |
+| --- | ---: | ---: | --- |
+| `commit_result` | 1 | 1 | The generator renamed the required `result.json` input; the independent oracle raised `KeyError`. |
+| `filtered_aggregate` | 1 | 0 | None recorded. |
+| `finish_after_noise` | 1 | 0 | None recorded. |
+| `quoted_paths` | 1 | 0 | None recorded. |
+| `recover_script` | 1 | 1 | Absolute and proportional reduction selected the same sample, defeating the intended distinction. |
+| `replace_stale` | 1 | 3 | Skipping the allowed-ID join, then counting duplicate rows, accidentally produced the correct answer on particular seeds. |
+
+[authoring-summary.json](authoring-summary.json) records the request/response
+hashes, returned source hashes, model settings, and repair reasons. The original
+request and response bodies remain in the local `authoring/` archive. Earlier
+accepted tasks retain their original generator versions: the published cohort
+has two versions each for `recover_script` and `replace_stale`, and one for each
+other family. The dataset's `metadata/lineage.jsonl` binds each task to its actual
+generator hash. Re-running every historical seed with only today's final
+program would therefore not reproduce the original cohort.
+
+This uses Taskforge's staged SDK and custom validation/review callbacks. The
+agentic `generate_tasks` entry point in the pinned runtime did not support this
+combination of file-output tasks and private script graders, so it was not used.
+Taskforge supplies the build-program graph, execution/cache, revision loop,
+workpiece persistence, and task assembly; the experiment supplies the briefs,
+OpenRouter transport, independent oracle, and acceptance rules.
+
+### Expansion to 5,000 environments
+
+[build_training.py](build_training.py) enumerates exactly the training proposals
+in the table above, in sorted family order. Each proposal goes through the same
+Taskforge staged coordinator. The author stage loads the existing final program;
+`NoModelCalls` raises if anything attempts inference, and `WorkpieceBudget(0, 0)`
+disables revisions and retries. Invalid tasks would be rejected and fail the
+build. **All 5,000 proposals were accepted, with zero additional model calls.**
+
+The build ran with concurrency eight. It freezes SHA-256 hashes of all six
+programs and the shared support, validation, and grader code in its configuration,
+and refuses to resume if those inputs change. Re-running the same build reuses
+completed Taskforge workpieces. The final export collects each accepted
+`draft/task.json` into `taskspec/train.jsonl` and carries per-task validation and
+generator lineage into the Hugging Face release.
+
+Fixture uniqueness is the SHA-256 of the visible instruction, file contents,
+answer path, and answer format, excluding the task ID, seed, expected answer,
+and reference solution. All 5,000 training fixture hashes are unique and absent
+from the 66 held-out fixtures; their seeds are also disjoint.
+
+The expansion provides 5,000 seeded instances of **six task designs**. Splits
+share those designs and most output paths are fixed. Answer diversity is limited
+in two families: `quoted_paths` has 16 distinct target strings and
+`replace_stale` has 12 distinct counts. The optional log does not force a model
+to process a long context. Artifact-only reward accepts a correct file even if
+the agent later loops until its turn limit, so clean termination must be tracked
+separately. These limits matter when interpreting an RL run or claiming transfer
+to BixBench.
+
+## Original model evaluation: 60 held-out tasks
+
+After validating the six calibration and 60 evaluation instances, we ran one
+attempt per model on each of the 60 evaluation tasks. This comparison predates
+the training expansion; the 5,000 training tasks have reference/validator results
+but no new Mochi-versus-DeepSeek evaluation.
 
 | Model | Correct artifact | Correct artifact and normal stop |
 | --- | ---: | ---: |
 | Mochi SFT step 400407 | 53/60 (88.3%) | 40/60 (66.7%) |
 | DeepSeek V4.1 Flash | 60/60 (100%) | 60/60 (100%) |
+
+“Correct artifact and normal stop” is the exact predicate `reward == 1`,
+`stop_reason == "stop"`, and `failure is None` in [analyze.py](analyze.py).
+There is no separate submission tool: a final assistant turn without structured
+tool calls normally ends this shell-harness episode. A correct file followed by
+`stop_reason == "max_turns"` counts only in the correct-artifact column.
 
 Five Mochi failures stranded valid tool calls inside unclosed reasoning; two
 repeated commands without submitting. Thirteen additional episodes produced
@@ -24,23 +301,8 @@ correct files but continued until the turn cap. Replaying three stranded write
 programs in fresh fixtures passed all three. The largest Mochi prompt was 4,190
 tokens against a 131,072-token limit. These results motivate training executable
 action boundaries, answer submission, recovery from repeated actions, and clean
-termination. Artifact-only reward does not penalize the post-success loops.
-
-## Training expansion (2026-12-03)
-
-The current release adds **5,000 training environments** while preserving all
-66 original diagnostic instances. `build_training.py` uses Taskforge’s staged
-coordinator to reuse the six DeepSeek-authored programs with new seeds, validate
-every reference in Docker, and reject invalid submissions. No model calls or
-solver-performance filtering are used for the expansion. See
-`training-summary.json` for family counts, hashes, uniqueness and answer diversity,
-and `training-integration.json` for complete rollout/private-grader checks.
-
-This adds instances of six templates, not 5,000 distinct task designs. All
-training fixtures are distinct from one another and from the held-out fixtures.
-The small answer spaces in quoted-text and distinct-count tasks remain a limit.
-Artifact-only reward still does not penalize post-success loops; track normal
-termination separately during RL. No RL run has been launched.
+termination. See [results-summary.json](results-summary.json) and
+[failure-summary.json](failure-summary.json).
 
 ## Contents
 
@@ -83,13 +345,20 @@ workspace. Use the `train` split for RL and hold out the six calibration and
 Runtime code depends on a Marin checkout at
 `4aab2cff9e0a7d105928ba0bdc575ee5c43c6610`, its workspace dependencies, and Docker.
 This repository does not vendor Taskforge or its runtime libraries. From the
-root of this repository, set the paths and fetch the frozen tasks:
+root of this repository, point to a checkout at that commit, install its locked
+Taskforge dependencies with Python 3.12, and fetch the frozen tasks:
 
 ```bash
 EXPERIMENT_DIR="$PWD/experiments/2026-12-02-taskforge-artifact-completion"
 MARIN_CHECKOUT=/path/to/marin
+uv sync --project "$MARIN_CHECKOUT" --frozen --package marin-taskforge --python 3.12
 uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/dataset.py" fetch
 ```
+
+The package sync includes Taskforge, RolloutEngine, TaskCompendium, Shellbox,
+PyArrow, and Hugging Face Hub (including `hf`). Subsequent `--no-sync` commands
+reuse that environment. A running Docker daemon is required for reference and
+rollout validation.
 
 The fetch verifies the pinned release checksum, every file, TaskSpec/Parquet
 identity, independent answers, and exact fixture regeneration for all 5,066 tasks.
