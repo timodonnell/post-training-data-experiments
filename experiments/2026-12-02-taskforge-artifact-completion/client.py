@@ -10,7 +10,9 @@ MODEL = 'deepseek/deepseek-v4.1-flash-1017'
 
 class OpenRouterClient:
     model = MODEL
-    def __init__(self, key: str, output: Path):
+    def __init__(self, key: str, output: Path, model: str = MODEL, reasoning: dict | None = None):
+        self.model = model
+        self.reasoning = reasoning if reasoning is not None else {'enabled': False}
         self.http = httpx.AsyncClient(base_url='https://openrouter.ai/api/v1', headers={'Authorization': 'Bearer '+key}, timeout=240)
         self.output = output
         self.count = 0
@@ -18,8 +20,8 @@ class OpenRouterClient:
         self.count += 1
         destination = self.output / f'call-{self.count:03d}'
         destination.mkdir(parents=True, exist_ok=False)
-        request = {'model': MODEL, 'messages': list(messages), 'max_tokens': policy.max_tokens,
-                   'temperature': policy.temperature, 'reasoning': {'enabled': False},
+        request = {'model': self.model, 'messages': list(messages), 'max_tokens': policy.max_tokens,
+                   'temperature': policy.temperature, 'reasoning': self.reasoning,
                    'provider': {'data_collection': 'deny', 'require_parameters': True}, **(request_fields or {})}
         (destination/'request.json').write_text(json.dumps(request, indent=2))
         started = time.time()

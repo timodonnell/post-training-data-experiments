@@ -37,9 +37,9 @@ def spec_for(task):
     return lower(task,task_machine=SETTINGS,verifier_machine=SETTINGS,limits=LIMITS,
                  factories={'docker':FACTORY}).model_copy(update={'trace':TraceMode.MESSAGES})
 
-async def one(task, label, connection, semaphore, mode='model'):
+async def one(task, label, connection, semaphore, mode='model', output_root: Path = ROOT):
     async with semaphore:
-        destination=ROOT/'evaluation'/label/task.id
+        destination=output_root/'evaluation'/label/task.id
         destination.mkdir(parents=True,exist_ok=True)
         if (destination/'summary.json').exists():
             return json.loads((destination/'summary.json').read_text())
@@ -59,7 +59,7 @@ async def one(task, label, connection, semaphore, mode='model'):
         result=None
         try:
             if mode!='model':
-                case=json.loads((ROOT/'cases'/f'{task.id}.json').read_text())
+                case=json.loads((output_root/'cases'/f'{task.id}.json').read_text())
                 model=replay(case,mode)
                 for message in model.messages:
                     for call in message.get('tool_calls',[]): call['function']['name']='bash'

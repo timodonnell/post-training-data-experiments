@@ -1,0 +1,60 @@
+{
+  "dataset": "bixbench-artifact-completion-diverse",
+  "release": "2026-12-03-v1",
+  "storage_url": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1",
+  "filer_url": "https://filer.marina.oa.dev/#s3%3A%2F%2Fmarin-us-east-02a%2Fexperiments%2Fpost-training-data-experiments%2Fbixbench-description-diversity%2F2026-12-03-v1",
+  "release_url": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1/release.json",
+  "release_sha256": "d648431a6e9d6de00745d46c9ec44879e41bc4a0615fc1acf65882ed22626684",
+  "verified_copy_manifest": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1/.verified-copy-manifest.json",
+  "verified_copy_manifest_sha256": "93133da33ec96c05beb8456fc932eb980b857b9c7fb3b600555400548f9cc057",
+  "verified_files": 39,
+  "verified_bytes": 92594663,
+  "split_counts": {
+    "train": 5000,
+    "calibration": 6,
+    "evaluation": 60
+  },
+  "intended_use": "Replacement for original 5,000-task RL training split. Calibration and evaluation remain held out; rewritten sample evaluation is diagnostic, not held-out benchmark evidence.",
+  "taskspec_schema_version": "0.30",
+  "marin_commit": "4aab2cff9e0a7d105928ba0bdc575ee5c43c6610",
+  "source": {
+    "repo_id": "timodonnell/taskforge-artifact-completion",
+    "revision": "8c031fe9f495fd251b2f25c83a8c04c0f6163542"
+  },
+  "models": {
+    "author": "deepseek/deepseek-v4.1-flash-1017",
+    "reviewer": "z-ai/glm-5.3",
+    "sample_solver": "deepseek/deepseek-v4.1-flash-1017"
+  },
+  "task_files": {
+    "train": {
+      "parquet": "data/train.parquet",
+      "parquet_sha256": "f0fa44b381956b8e9d7300e91ded37322325808cd75268455d48fb28a4eddee0",
+      "jsonl": "taskspec/train.jsonl",
+      "jsonl_sha256": "0a93ddafb4c942bf52dae25a21c63c38a4760d9df4027a6a6d502e3852f90897"
+    },
+    "calibration": {
+      "parquet": "data/calibration.parquet",
+      "parquet_sha256": "404fd54abd69b36147bf0cf994abc11872954d28acd595bd536b1d819662031d",
+      "jsonl": "taskspec/calibration.jsonl",
+      "jsonl_sha256": "3bf51ed933464e79710178e358a44948db7aae52987c59dbcc1af4dff3877b6c"
+    },
+    "evaluation": {
+      "parquet": "data/evaluation.parquet",
+      "parquet_sha256": "7bce691976633ba6eaf564a069bea1ebf7da6ad97ca4f60537c26156d36d2921",
+      "jsonl": "taskspec/evaluation.jsonl",
+      "jsonl_sha256": "620ac73f2bf04c3eab71215fbdc1bc472d379ce81f84d6ed922f1667f44bd057"
+    }
+  },
+  "validation": {
+    "model_authorship_matches": 5000,
+    "independent_answer_checks": 5000,
+    "executable_contract_identity_checks": 5000,
+    "review_accepted": 5000,
+    "sample_solver_tasks": 60,
+    "sample_correct_artifacts": 60,
+    "sample_correct_artifacts_and_clean_stops": 60
+  },
+  "hugging_face_publication": "Not published: current credential returned HTTP 403 on dataset creation.",
+  "atlas_registration": "Not performed. Existing Atlas PR pins the original release."
+}

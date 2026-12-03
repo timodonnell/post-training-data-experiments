@@ -1,0 +1,6 @@
+/run/
+/release/
+/download/
+/evaluation/
+/__pycache__/
+/.pytest_cache/
