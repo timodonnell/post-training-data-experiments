@@ -1,0 +1,12 @@
+{
+  "endpoint": "/serve/inference-2b1910bfe451478c94dfd5472f5e1859",
+  "task": "/chrismcconnell/eval-pipeline-mochi-sft-step400407-mini5-cc17fc2bb45d5b75ac1883a89349e13d-7d9c563e/inference-2b1910bfe451478c94dfd5472f5e1859/0",
+  "verified_by": "read-only /proc command-line inspection through Iris task exec",
+  "dtype": "bfloat16",
+  "max_model_len": 131072,
+  "tokenizer_revision": "3f6879acdaf3dae7874b2d48c7d11b9d8c6faf09",
+  "reasoning_parser": "grug",
+  "tool_call_parser": "hermes",
+  "enable_thinking": true,
+  "historical_bixbench_reasoning_parser": "grug_multi_think"
+}

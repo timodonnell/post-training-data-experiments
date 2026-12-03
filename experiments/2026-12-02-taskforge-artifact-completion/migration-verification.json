@@ -1,0 +1,9 @@
+{
+  "clean_copy": true,
+  "dataset_revision": "0b28a3a924aae53659387d04b26e7a2517a4a7a3",
+  "task_verification": "All 66 hashes, independent answers, TaskSpecs, and fixture regenerations passed.",
+  "executed_controls": 24,
+  "reference_passes": 6,
+  "invalid_submission_rejections": 18,
+  "model_calls": 0
+}

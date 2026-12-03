@@ -1,0 +1,26 @@
+[
+  {
+    "id": "replace_stale-5104",
+    "primary_reward": 0.0,
+    "fresh_fixture_replay_reward": 1.0,
+    "calls_replayed": 1,
+    "new_model_inference": false,
+    "scope": "Replay only the stranded command, then a synthetic final stop. This is not a rerun with a fixed server parser."
+  },
+  {
+    "id": "replace_stale-5106",
+    "primary_reward": 0.0,
+    "fresh_fixture_replay_reward": 1.0,
+    "calls_replayed": 1,
+    "new_model_inference": false,
+    "scope": "Replay only the stranded command, then a synthetic final stop. This is not a rerun with a fixed server parser."
+  },
+  {
+    "id": "replace_stale-5107",
+    "primary_reward": 0.0,
+    "fresh_fixture_replay_reward": 1.0,
+    "calls_replayed": 1,
+    "new_model_inference": false,
+    "scope": "Replay only the stranded command, then a synthetic final stop. This is not a rerun with a fixed server parser."
+  }
+]

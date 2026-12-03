@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-02",
+  "base_marin_commit": "4aab2cff9e0a7d105928ba0bdc575ee5c43c6610",
+  "source": "Taskforge staged SDK; fixed family proposals; DeepSeek-authored new programs",
+  "calibration_tasks": 6,
+  "evaluation_tasks": 60,
+  "primary_attempts": 120,
+  "reference_passes": 66,
+  "negative_validation_checks": 396,
+  "integration_controls": {
+    "reference_passes": 6,
+    "invalid_submission_rejections": 18
+  },
+  "uncached_fixture_regeneration_matches": 66,
+  "model_authored_repair_count": 5,
+  "api_usage": {
+    "authoring_deepseek": {
+      "calls": 11,
+      "prompt_tokens": 20185,
+      "completion_tokens": 17683,
+      "reported_cost_usd": 0.008321883879999999
+    },
+    "primary_deepseek": {
+      "calls": 231,
+      "prompt_tokens": 211364,
+      "completion_tokens": 28890,
+      "reported_cost_usd": 0.02293097328000001
+    },
+    "calibration_deepseek": {
+      "calls": 3,
+      "prompt_tokens": 1825,
+      "completion_tokens": 213,
+      "reported_cost_usd": 0.00032993599999999997
+    },
+    "primary_mochi": {
+      "calls": 446,
+      "prompt_tokens": 559161,
+      "completion_tokens": 45921,
+      "reported_cost_usd": null
+    }
+  },
+  "evaluation_sha256": "620ac73f2bf04c3eab71215fbdc1bc472d379ce81f84d6ed922f1667f44bd057",
+  "code_sha256": {
+    "analyze.py": "3ff30fc3d82fef637157881c4faa5731f1804bb57f5e963fd7c6faeb031bd4a4",
+    "briefs.py": "876c0e37aa23a96e3d3fe039ef41183753e0248e05de8bc6f5e37b9d0ec47014",
+    "build.py": "327842247948bc016e823e8816d10624302a9fba6a505299746315759481f1fa",
+    "client.py": "2da2539ee31a069bf22d6af412d88b42101a889969d2f5bf5776cacd19173bd9",
+    "controls.py": "2e0c5a3bd82c4d8027c06b5845c27c7165703ffaafee2520903462f7daffc953",
+    "counterfactual.py": "38a5889868993dca55ad162ea7dfed864f27401a4872e6468714ce4ef68a411a",
+    "credentials.py": "89a0fc62a53a3f0ec66406d0311851ab5609ebf2e0d1b401efe8538ef53a80c2",
+    "dataset.py": "ed4cb0892039e97c28fcafbd00cebd7c22caf66a6347143af4dc55ece5e74881",
+    "evaluate.py": "928d2b41dd6ce7a9c5e1c22a1a6bef97b04eaf960d19604a88bf3616f3d01823",
+    "failure_evidence.py": "56d29d22c3b282c16b8e24f1b14c8c6cbe263b90946368799a36f2d5e2132da7",
+    "grader.py": "b5b4f0075f1cae61fc8649ea60b0fa43524ce493b9f6609467685228dba4798f",
+    "package_report.py": "7bddcdb6b1f835b22f63d7c2e7cd0999b8d56391cecfa560c325582fa233d1f9",
+    "programs/commit_result.py": "1cb5cc5efff2c7307d863b77e80b65051ca145dd529c4307f01f2063f90a8bcd",
+    "programs/filtered_aggregate.py": "75439a328afe08a503eb34c7e18465befa0147745ae4169ed4bc9c122128aaf5",
+    "programs/finish_after_noise.py": "8d5b415f631e61ecc0e6f9faaefd3f23db8307a0aee351f1a3935d2c9eeb8dd4",
+    "programs/quoted_paths.py": "d35f7ecc979aba81f587280190b4c2945a0100065f1bbe08d8b62046505e08cc",
+    "programs/recover_script.py": "f90c87fa95c407a80178756f8a21d7efad8251865449449a9476059d2fbee401",
+    "programs/replace_stale.py": "b0fd0a20c81a21d4f4ce306e0c4942915af979e775de7f5f86b5740cb4faae48",
+    "reproducibility.py": "37d8398bc5fe96fac76c554b24867e06a43ddae9356c0fb7c87a83af88f206a8",
+    "support.py": "8b3450bb5d333308214c8f8fe0b678d9c63cb544bf5624ca0eea2fd124dbc4ef",
+    "validation.py": "23e3097ed70c4f33dd4914db18b47ff4632ce2980e0d76ae83f7836d4dc4f1e4"
+  },
+  "serving": {
+    "endpoint": "/serve/inference-2b1910bfe451478c94dfd5472f5e1859",
+    "task": "/chrismcconnell/eval-pipeline-mochi-sft-step400407-mini5-cc17fc2bb45d5b75ac1883a89349e13d-7d9c563e/inference-2b1910bfe451478c94dfd5472f5e1859/0",
+    "verified_by": "read-only /proc command-line inspection through Iris task exec",
+    "dtype": "bfloat16",
+    "max_model_len": 131072,
+    "tokenizer_revision": "3f6879acdaf3dae7874b2d48c7d11b9d8c6faf09",
+    "reasoning_parser": "grug",
+    "tool_call_parser": "hermes",
+    "enable_thinking": true,
+    "historical_bixbench_reasoning_parser": "grug_multi_think"
+  },
+  "evaluation_configuration": {
+    "mochi_endpoint": "/serve/inference-2b1910bfe451478c94dfd5472f5e1859",
+    "mochi_checkpoint": "s3://marin-us-east-08a/marin/models/mochi-sft/hero-sft-fullab-step393k-v2/step-400407/2af3f828aa-cpu-a1",
+    "deepseek_model": "deepseek/deepseek-v4.1-flash-1017",
+    "harness": "RolloutEngine ShellHarness, one bash tool",
+    "temperature": 0,
+    "max_output_tokens": 16384,
+    "limits": {
+      "max_turns": 16,
+      "max_total_tokens": null,
+      "model_turn_timeout": 180.0,
+      "tool_turn_timeout": 20.0,
+      "total_turn_timeout": 360.0,
+      "attempt_timeout": 420.0,
+      "verifier_timeout": 30.0,
+      "cleanup_timeout": 20.0
+    },
+    "reasoning": "enabled on both models",
+    "sampling": "one attempt per frozen task per model",
+    "selection": "all valid tasks; no model-performance filtering"
+  },
+  "private_record": "Migrated to post-training-data-experiments; exact original run archived locally in artifacts/original-run.zip."
+}

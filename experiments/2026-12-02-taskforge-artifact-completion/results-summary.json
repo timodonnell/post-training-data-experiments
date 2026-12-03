@@ -1,0 +1,131 @@
+{
+  "models": {
+    "mochi": {
+      "correct": 53,
+      "total": 60,
+      "accuracy": 0.8833333333333333,
+      "descriptive_wilson_95_interval": [
+        0.7782121197582914,
+        0.9423227935994396
+      ],
+      "clean_completions": 40,
+      "correct_but_turn_limited": 13,
+      "missing_artifacts": 4,
+      "ungraded": 0,
+      "infrastructure_failures": 0,
+      "mean_model_turns": 7.433333333333334,
+      "mean_completion_tokens": 765.35,
+      "mean_elapsed_seconds": 31.42723409732183,
+      "total_completion_tokens": 45921,
+      "stop_reasons": {
+        "stop": 45,
+        "max_turns": 15
+      },
+      "reported_api_cost_usd": null
+    },
+    "deepseek": {
+      "correct": 60,
+      "total": 60,
+      "accuracy": 1.0,
+      "descriptive_wilson_95_interval": [
+        0.93982814785791,
+        0.9999999999999998
+      ],
+      "clean_completions": 60,
+      "correct_but_turn_limited": 0,
+      "missing_artifacts": 0,
+      "ungraded": 0,
+      "infrastructure_failures": 0,
+      "mean_model_turns": 3.85,
+      "mean_completion_tokens": 481.5,
+      "mean_elapsed_seconds": 6.609263241291046,
+      "total_completion_tokens": 28890,
+      "stop_reasons": {
+        "stop": 60
+      },
+      "reported_api_cost_usd": 0.02293097328
+    }
+  },
+  "families": {
+    "commit_result": {
+      "mochi": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      },
+      "deepseek": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      }
+    },
+    "filtered_aggregate": {
+      "mochi": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      },
+      "deepseek": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      }
+    },
+    "finish_after_noise": {
+      "mochi": {
+        "correct": 8,
+        "clean_completions": 8,
+        "total": 10
+      },
+      "deepseek": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      }
+    },
+    "quoted_paths": {
+      "mochi": {
+        "correct": 8,
+        "clean_completions": 6,
+        "total": 10
+      },
+      "deepseek": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      }
+    },
+    "recover_script": {
+      "mochi": {
+        "correct": 10,
+        "clean_completions": 1,
+        "total": 10
+      },
+      "deepseek": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      }
+    },
+    "replace_stale": {
+      "mochi": {
+        "correct": 7,
+        "clean_completions": 5,
+        "total": 10
+      },
+      "deepseek": {
+        "correct": 10,
+        "clean_completions": 10,
+        "total": 10
+      }
+    }
+  },
+  "paired_outcomes": {
+    "(1.0, 1.0)": 53,
+    "(0.0, 1.0)": 7
+  },
+  "task_count": 60,
+  "attempt_count": 120,
+  "pairing_verified": true,
+  "note": "One attempt per model/task. Seeded instances share six templates; intervals do not measure transfer across task families."
+}

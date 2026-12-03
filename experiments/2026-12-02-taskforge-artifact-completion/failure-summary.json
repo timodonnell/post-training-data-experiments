@@ -1,0 +1,222 @@
+[
+  {
+    "id": "finish_after_noise-5104",
+    "reward": 0.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2305,
+    "last_completion_tokens": 65,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "finish_after_noise-5107",
+    "reward": 0.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2326,
+    "last_completion_tokens": 54,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "quoted_paths-5100",
+    "reward": 0.0,
+    "stop_reason": "stop",
+    "last_prompt_tokens": 502,
+    "last_completion_tokens": 53,
+    "has_open_thinking_marker": true,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 0
+  },
+  {
+    "id": "quoted_paths-5101",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2284,
+    "last_completion_tokens": 28,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "quoted_paths-5108",
+    "reward": 0.0,
+    "stop_reason": "stop",
+    "last_prompt_tokens": 501,
+    "last_completion_tokens": 65,
+    "has_open_thinking_marker": true,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 0
+  },
+  {
+    "id": "quoted_paths-5109",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 3442,
+    "last_completion_tokens": 24,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5101",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 3118,
+    "last_completion_tokens": 186,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5102",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2937,
+    "last_completion_tokens": 190,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5103",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2959,
+    "last_completion_tokens": 24,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5104",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 3591,
+    "last_completion_tokens": 164,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5105",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2987,
+    "last_completion_tokens": 24,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5106",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 3038,
+    "last_completion_tokens": 24,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5107",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2990,
+    "last_completion_tokens": 24,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5108",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2981,
+    "last_completion_tokens": 24,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "recover_script-5109",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 2783,
+    "last_completion_tokens": 170,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "replace_stale-5100",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 3920,
+    "last_completion_tokens": 25,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "replace_stale-5101",
+    "reward": 1.0,
+    "stop_reason": "max_turns",
+    "last_prompt_tokens": 4190,
+    "last_completion_tokens": 25,
+    "has_open_thinking_marker": false,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 1
+  },
+  {
+    "id": "replace_stale-5104",
+    "reward": 0.0,
+    "stop_reason": "stop",
+    "last_prompt_tokens": 996,
+    "last_completion_tokens": 763,
+    "has_open_thinking_marker": true,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 0
+  },
+  {
+    "id": "replace_stale-5106",
+    "reward": 0.0,
+    "stop_reason": "stop",
+    "last_prompt_tokens": 984,
+    "last_completion_tokens": 737,
+    "has_open_thinking_marker": true,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 0
+  },
+  {
+    "id": "replace_stale-5107",
+    "reward": 0.0,
+    "stop_reason": "stop",
+    "last_prompt_tokens": 1043,
+    "last_completion_tokens": 752,
+    "has_open_thinking_marker": true,
+    "has_close_thinking_marker": false,
+    "literal_tool_markup": true,
+    "parsed_final_tool_calls": 0
+  }
+]

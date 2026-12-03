@@ -1,0 +1,24 @@
+# Generated tasks are fetched from the pinned Hugging Face release.
+/cases/
+/taskspec/
+/.hf-release/
+/.hf-download/
+
+# Preserve the original local evidence without committing large raw payloads.
+/artifacts/
+/authoring/
+/taskforge/
+/evaluation/
+/counterfactual/
+/failure-evidence/
+/setup-failures/
+/tokenizer/
+
+# Full transcript-bearing products can be regenerated from the raw evidence.
+/report.html
+/report-preview.png
+/evaluation-paired.json
+/evaluation-controls.json
+/evaluation-calibration.json
+/results.json
+/SHA256SUMS

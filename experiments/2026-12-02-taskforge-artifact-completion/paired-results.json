@@ -1,0 +1,482 @@
+[
+  {
+    "id": "commit_result-5100",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5101",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5102",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5103",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5104",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5105",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5106",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5107",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5108",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "commit_result-5109",
+    "family": "commit_result",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "1467cc1ed337c61491056f444938f5907ba282d27a0c8b7c82e1ac7ddfbfcd82"
+  },
+  {
+    "id": "filtered_aggregate-5100",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5101",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5102",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5103",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5104",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5105",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5106",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5107",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5108",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "filtered_aggregate-5109",
+    "family": "filtered_aggregate",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "f586c6b4a644760f1fe554f57c913ca390949c452d44aecad94a54924a7795a7"
+  },
+  {
+    "id": "finish_after_noise-5100",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5101",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5102",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5103",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5104",
+    "family": "finish_after_noise",
+    "mochi": 0.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5105",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5106",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5107",
+    "family": "finish_after_noise",
+    "mochi": 0.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5108",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "finish_after_noise-5109",
+    "family": "finish_after_noise",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "926eaf3966c6b8022fa88e345cfb26319fda87015757ed5941b9940b331fbdbc"
+  },
+  {
+    "id": "quoted_paths-5100",
+    "family": "quoted_paths",
+    "mochi": 0.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "24e424d10a6f6e843a58ce9adbcab75385c0e76d423f27a8be89a21aaebe5df2"
+  },
+  {
+    "id": "quoted_paths-5101",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "6db48d10d18bb263b94e0690bed147e25cc9291d774131ac4f2bebec7646d442"
+  },
+  {
+    "id": "quoted_paths-5102",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "a59825ffd0cb80eff929b3a28a6f96c38074c78e8689599efb8725604f99080d"
+  },
+  {
+    "id": "quoted_paths-5103",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "6db48d10d18bb263b94e0690bed147e25cc9291d774131ac4f2bebec7646d442"
+  },
+  {
+    "id": "quoted_paths-5104",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "6db48d10d18bb263b94e0690bed147e25cc9291d774131ac4f2bebec7646d442"
+  },
+  {
+    "id": "quoted_paths-5105",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "24e424d10a6f6e843a58ce9adbcab75385c0e76d423f27a8be89a21aaebe5df2"
+  },
+  {
+    "id": "quoted_paths-5106",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "6db48d10d18bb263b94e0690bed147e25cc9291d774131ac4f2bebec7646d442"
+  },
+  {
+    "id": "quoted_paths-5107",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "a59825ffd0cb80eff929b3a28a6f96c38074c78e8689599efb8725604f99080d"
+  },
+  {
+    "id": "quoted_paths-5108",
+    "family": "quoted_paths",
+    "mochi": 0.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "24e424d10a6f6e843a58ce9adbcab75385c0e76d423f27a8be89a21aaebe5df2"
+  },
+  {
+    "id": "quoted_paths-5109",
+    "family": "quoted_paths",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "24e424d10a6f6e843a58ce9adbcab75385c0e76d423f27a8be89a21aaebe5df2"
+  },
+  {
+    "id": "recover_script-5100",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5101",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5102",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5103",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5104",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5105",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5106",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5107",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5108",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "recover_script-5109",
+    "family": "recover_script",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "95601b92b3ff2f4f4f4c61458923117d7941dae716363f0036d78f2cc243e938"
+  },
+  {
+    "id": "replace_stale-5100",
+    "family": "replace_stale",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5101",
+    "family": "replace_stale",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5102",
+    "family": "replace_stale",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5103",
+    "family": "replace_stale",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5104",
+    "family": "replace_stale",
+    "mochi": 0.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5105",
+    "family": "replace_stale",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5106",
+    "family": "replace_stale",
+    "mochi": 0.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5107",
+    "family": "replace_stale",
+    "mochi": 0.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5108",
+    "family": "replace_stale",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  },
+  {
+    "id": "replace_stale-5109",
+    "family": "replace_stale",
+    "mochi": 1.0,
+    "deepseek": 1.0,
+    "identical_initial_messages_tools_and_budget": true,
+    "shared_request_sha256": "2efc47a2a90e4416f0798e0a081212f96e7b7fc86847491d5ab2a99beab021b2"
+  }
+]

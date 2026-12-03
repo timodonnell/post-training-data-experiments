@@ -1,0 +1,14 @@
+{
+  "original_archive": "artifacts/original-run.zip",
+  "original_archive_sha256": "0fc153b3d4e598a1f9bf23b6c2781f4e85c1ee971002639cb0dd82bbac83a5e1",
+  "original_marin_commit": "4aab2cff9e0a7d105928ba0bdc575ee5c43c6610",
+  "raw_evidence_in_git": false,
+  "preserved": "Original TaskSpec JSONL, cases, authoring outputs, model requests/responses and evaluation outcomes.",
+  "code_changes": [
+    "Moved oracle, grader, control and brief helpers into this experiment.",
+    "Removed box-specific credential-file lookup; use OPENROUTER_API_KEY.",
+    "Evaluate frozen TaskSpecs without requiring local workpiece state.",
+    "Added Hugging Face release export, fetch and verification.",
+    "Made the notebook depend only on compact tracked evidence."
+  ]
+}

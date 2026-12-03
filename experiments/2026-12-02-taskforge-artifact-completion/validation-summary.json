@@ -1,0 +1,1190 @@
+[
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-4100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5101",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5102",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5103",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5104",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5105",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5106",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5107",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5108",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "commit_result-5109",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-4100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5101",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5102",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5103",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5104",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5105",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5106",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5107",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5108",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "filtered_aggregate-5109",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-4100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5101",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5102",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5103",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5104",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5105",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5106",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5107",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5108",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "finish_after_noise-5109",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-4100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5101",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5102",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5103",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5104",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5105",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5106",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5107",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5108",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "quoted_paths-5109",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-4100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5101",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5102",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5103",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5104",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5105",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5106",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5107",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5108",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "recover_script-5109",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-4100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5100",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5101",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5102",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5103",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5104",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5105",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5106",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5107",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5108",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  },
+  {
+    "calibration_band": "not_applied",
+    "note": "Task validity only; model scores do not filter the cohort.",
+    "reference": {
+      "id": "replace_stale-5109",
+      "initial_reward": 0,
+      "negative_controls": {
+        "chat_only_or_wrong_path": 0.0,
+        "empty_file": 0.0,
+        "extra_document": 0.0,
+        "malformed_file": 0.0,
+        "missing_file": 0.0,
+        "well_formed_wrong_answer": 0.0
+      },
+      "reference_reward": 1
+    },
+    "valid": true
+  }
+]

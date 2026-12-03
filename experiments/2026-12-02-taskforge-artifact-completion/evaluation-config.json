@@ -1,0 +1,21 @@
+{
+  "mochi_endpoint": "/serve/inference-2b1910bfe451478c94dfd5472f5e1859",
+  "mochi_checkpoint": "s3://marin-us-east-08a/marin/models/mochi-sft/hero-sft-fullab-step393k-v2/step-400407/2af3f828aa-cpu-a1",
+  "deepseek_model": "deepseek/deepseek-v4.1-flash-1017",
+  "harness": "RolloutEngine ShellHarness, one bash tool",
+  "temperature": 0,
+  "max_output_tokens": 16384,
+  "limits": {
+    "max_turns": 16,
+    "max_total_tokens": null,
+    "model_turn_timeout": 180.0,
+    "tool_turn_timeout": 20.0,
+    "total_turn_timeout": 360.0,
+    "attempt_timeout": 420.0,
+    "verifier_timeout": 30.0,
+    "cleanup_timeout": 20.0
+  },
+  "reasoning": "enabled on both models",
+  "sampling": "one attempt per frozen task per model",
+  "selection": "all valid tasks; no model-performance filtering"
+}

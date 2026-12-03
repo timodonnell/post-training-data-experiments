@@ -1,0 +1,35 @@
+{
+  "repo_id": "timodonnell/taskforge-artifact-completion",
+  "repo_type": "dataset",
+  "revision": "0b28a3a924aae53659387d04b26e7a2517a4a7a3",
+  "url": "https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion",
+  "release_url": "https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion/blob/0b28a3a924aae53659387d04b26e7a2517a4a7a3/release.json",
+  "release_sha256": "24edd2c86fef44a31e402abadaf8177cd7fe8823dea75bf183eae4ae04015f0c",
+  "split_counts": {
+    "calibration": 6,
+    "evaluation": 60
+  },
+  "intended_use": "evaluation; no training split",
+  "taskspec_schema_version": "0.30",
+  "marin_commit": "4aab2cff9e0a7d105928ba0bdc575ee5c43c6610",
+  "task_files": {
+    "calibration": {
+      "parquet": "data/calibration.parquet",
+      "jsonl": "taskspec/calibration.jsonl",
+      "jsonl_sha256": "3bf51ed933464e79710178e358a44948db7aae52987c59dbcc1af4dff3877b6c"
+    },
+    "evaluation": {
+      "parquet": "data/evaluation.parquet",
+      "jsonl": "taskspec/evaluation.jsonl",
+      "jsonl_sha256": "620ac73f2bf04c3eab71215fbdc1bc472d379ce81f84d6ed922f1667f44bd057"
+    }
+  },
+  "independent_qc": {
+    "reference_passes": 66,
+    "negative_control_rejections": 396,
+    "uncached_fixture_regeneration_matches": 66,
+    "method": "Independent deterministic oracles, executed Docker reference solutions, invalid-submission controls, seeded regeneration.",
+    "evidence": "metadata/validation.jsonl"
+  },
+  "atlas_registration": "not performed"
+}
