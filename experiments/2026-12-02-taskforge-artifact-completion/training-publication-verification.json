@@ -1,0 +1,15 @@
+{
+  "repo_id": "timodonnell/taskforge-artifact-completion",
+  "revision": "8c031fe9f495fd251b2f25c83a8c04c0f6163542",
+  "split_counts": {
+    "calibration": 6,
+    "evaluation": 60,
+    "train": 5000
+  },
+  "fresh_download_checksums": "passed",
+  "uncached_regeneration_matches": 5066,
+  "taskspec_parquet_identity": "all 5066",
+  "heldout_taskspec_bytes": "unchanged from v1",
+  "datasets_load_dataset": "all splits loaded and all TaskSpecs parsed",
+  "python_hash_seed": 937
+}

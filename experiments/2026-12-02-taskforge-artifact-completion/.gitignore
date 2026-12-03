@@ -22,3 +22,8 @@
 /evaluation-calibration.json
 /results.json
 /SHA256SUMS
+
+# Expanded training builds and packaged releases.
+/.hf-release-*/
+/.hf-verify-*/
+/training-validation/

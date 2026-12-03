@@ -26,9 +26,25 @@ tokens against a 131,072-token limit. These results motivate training executable
 action boundaries, answer submission, recovery from repeated actions, and clean
 termination. Artifact-only reward does not penalize the post-success loops.
 
+## Training expansion (2026-12-03)
+
+The current release adds **5,000 training environments** while preserving all
+66 original diagnostic instances. `build_training.py` uses Taskforge’s staged
+coordinator to reuse the six DeepSeek-authored programs with new seeds, validate
+every reference in Docker, and reject invalid submissions. No model calls or
+solver-performance filtering are used for the expansion. See
+`training-summary.json` for family counts, hashes, uniqueness and answer diversity,
+and `training-integration.json` for complete rollout/private-grader checks.
+
+This adds instances of six templates, not 5,000 distinct task designs. All
+training fixtures are distinct from one another and from the held-out fixtures.
+The small answer spaces in quoted-text and distinct-count tasks remain a limit.
+Artifact-only reward still does not penalize post-success loops; track normal
+termination separately during RL. No RL run has been launched.
+
 ## Contents
 
-- `build.py`, `client.py`, `briefs.py`, `programs/`: Taskforge authoring and generation.
+- `build.py`, `build_training.py`, `client.py`, `briefs.py`, `programs/`: Taskforge authoring and generation.
 - `support.py`, `validation.py`, `grader.py`, `controls.py`: task assembly,
   independent answers, reference execution, and invalid-submission controls.
 - `evaluate.py`, `counterfactual.py`, `failure_evidence.py`: paired evaluation and diagnostics.
@@ -58,9 +74,9 @@ The release contains exact TaskSpec JSONL, readable Parquet rows, private
 reference cases, the actual generator version for each task, independent
 validation, and checksums. All fixtures and verifier resources are embedded in
 the TaskSpecs. Keep verifier answers and reference programs outside the policy
-workspace. There is no training split: the six calibration and 60 evaluation
-instances preserve the original diagnostic cohort. Use new seeds and more
-independent templates for future RL training.
+workspace. Use the `train` split for RL and hold out the six calibration and
+60 evaluation instances. The original evaluation-only release is pinned in
+`dataset-evaluation.json`; `dataset.json` pins the expanded release.
 
 ## Reproduce
 
@@ -76,12 +92,26 @@ uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/dataset.py"
 ```
 
 The fetch verifies the pinned release checksum, every file, TaskSpec/Parquet
-identity, independent answers, and exact fixture regeneration for all 66 tasks.
+identity, independent answers, and exact fixture regeneration for all 5,066 tasks.
 It refuses to replace changed local task files. `hf` must be available on PATH.
 For a local export, use `dataset.py export --output DIRECTORY` (requires the
-original workpiece evidence); `dataset.py verify DIRECTORY` rechecks a release.
+original and training workpiece evidence); `dataset.py verify DIRECTORY` rechecks a release.
 
-Run all 24 reference/invalid-submission integration controls without model calls:
+To regenerate the training set, use a copy without existing training workpieces;
+resuming the same command reuses completed Taskforge validation. The 66 original
+tasks must be installed first. The build refuses changed generator/support code
+when resuming a cohort. No OpenRouter key or inference endpoint is required:
+
+```bash
+uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/build_training.py" --concurrency 8
+uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/validate_training.py"
+```
+
+`validate_training.py` runs 48 full rollout/private-verifier controls on 12 new
+training tasks. Reference execution and six negative checks also run for every
+training instance during the build.
+
+Run all 24 original reference/invalid-submission integration controls without model calls:
 
 ```bash
 uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/evaluate.py" --calibration --controls
@@ -133,8 +163,8 @@ score, a general model ranking, or proof of RL transfer. No RL training was run.
 
 `dataset.json` pins the source and release evidence. Parquet rows expose
 `task_json`, so an importer can use `TaskSpec.model_validate_json(row["task_json"])`
-without reconstructing fixtures or graders. Preserve the source task IDs and the
-`evaluation` intended use. The release's independent QC is separate from Atlas
+without reconstructing fixtures or graders. Preserve the source task IDs and split-specific
+intended use: `training` for `train`, `evaluation` for the diagnostic splits. The release's independent QC is separate from Atlas
 curation admission or sampled assessment.
 
 Marin's current process is documented in

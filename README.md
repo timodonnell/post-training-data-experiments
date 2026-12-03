@@ -8,7 +8,7 @@ are ignored.
 
 | Experiment | Question | Result |
 | --- | --- | --- |
-| [Taskforge artifact completion](experiments/2026-12-02-taskforge-artifact-completion/) | Can small generated environments reproduce missing submissions and poor stopping behavior? | Mochi: 53/60 correct artifacts, 40/60 clean completions. DeepSeek V4.1 Flash: 60/60 on both. |
+| [Taskforge artifact completion](experiments/2026-12-02-taskforge-artifact-completion/) | Can small generated environments reproduce missing submissions and poor stopping behavior? | 5,000 training environments plus 66 held-out instances. Mochi: 53/60 correct artifacts, 40/60 clean completions. DeepSeek V4.1 Flash: 60/60 on both. |
 
 See [experiment conventions](experiments/README.md) when adding an experiment.
 The existing Apache-2.0 license applies to this repository.

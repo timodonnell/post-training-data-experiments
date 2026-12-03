@@ -1,0 +1,408 @@
+{
+  "tasks": 12,
+  "controls": 48,
+  "passed": 48,
+  "reference_passes": 12,
+  "negative_control_rejections": 36,
+  "task_ids": [
+    "commit_result-100000",
+    "commit_result-100833",
+    "filtered_aggregate-100000",
+    "filtered_aggregate-100833",
+    "finish_after_noise-100000",
+    "finish_after_noise-100832",
+    "quoted_paths-100000",
+    "quoted_paths-100832",
+    "recover_script-100000",
+    "recover_script-100832",
+    "replace_stale-100000",
+    "replace_stale-100832"
+  ],
+  "method": "First and last training seed per family, using RolloutEngine, ShellHarness, Docker and private verifier.",
+  "results": [
+    {
+      "id": "commit_result-100000",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "commit_result-100000",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "commit_result-100000",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "commit_result-100000",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "commit_result-100833",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "commit_result-100833",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "commit_result-100833",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "commit_result-100833",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100000",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100000",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100000",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100000",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100833",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100833",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100833",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "filtered_aggregate-100833",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100000",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100000",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100000",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100000",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100832",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100832",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100832",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "finish_after_noise-100832",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100000",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100000",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100000",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100000",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100832",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100832",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100832",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "quoted_paths-100832",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100000",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100000",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100000",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100000",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100832",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100832",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100832",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "recover_script-100832",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100000",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100000",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100000",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100000",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100832",
+      "model": "training-reference",
+      "reward": 1.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100832",
+      "model": "training-chat_only",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100832",
+      "model": "training-wrong_path",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 2,
+      "failure": null
+    },
+    {
+      "id": "replace_stale-100832",
+      "model": "training-literal_tool_markup",
+      "reward": 0.0,
+      "stop_reason": "stop",
+      "model_turns": 1,
+      "failure": null
+    }
+  ]
+}

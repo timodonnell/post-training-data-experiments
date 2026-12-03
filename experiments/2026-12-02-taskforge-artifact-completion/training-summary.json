@@ -1,0 +1,61 @@
+{
+  "count": 5000,
+  "first_seed": 100000,
+  "generator_sha256": {
+    "commit_result": "1cb5cc5efff2c7307d863b77e80b65051ca145dd529c4307f01f2063f90a8bcd",
+    "filtered_aggregate": "75439a328afe08a503eb34c7e18465befa0147745ae4169ed4bc9c122128aaf5",
+    "recover_script": "f90c87fa95c407a80178756f8a21d7efad8251865449449a9476059d2fbee401",
+    "replace_stale": "b0fd0a20c81a21d4f4ce306e0c4942915af979e775de7f5f86b5740cb4faae48",
+    "quoted_paths": "d35f7ecc979aba81f587280190b4c2945a0100065f1bbe08d8b62046505e08cc",
+    "finish_after_noise": "8d5b415f631e61ecc0e6f9faaefd3f23db8307a0aee351f1a3935d2c9eeb8dd4"
+  },
+  "support_sha256": {
+    "support.py": "8b3450bb5d333308214c8f8fe0b678d9c63cb544bf5624ca0eea2fd124dbc4ef",
+    "validation.py": "23e3097ed70c4f33dd4914db18b47ff4632ce2980e0d76ae83f7836d4dc4f1e4",
+    "grader.py": "b5b4f0075f1cae61fc8649ea60b0fa43524ce493b9f6609467685228dba4798f"
+  },
+  "release": "2026-12-03-v2",
+  "family_counts": {
+    "commit_result": 834,
+    "filtered_aggregate": 834,
+    "finish_after_noise": 833,
+    "quoted_paths": 833,
+    "recover_script": 833,
+    "replace_stale": 833
+  },
+  "reference_passes": 5000,
+  "negative_control_rejections": 30000,
+  "unique_visible_fixtures": 5000,
+  "heldout_fixture_overlap": 0,
+  "heldout_seed_overlap": 0,
+  "heldout_instances": 66,
+  "model_calls": 0,
+  "answer_diversity": {
+    "commit_result": {
+      "distinct_answers": 834,
+      "largest_answer_frequency": 1
+    },
+    "filtered_aggregate": {
+      "distinct_answers": 360,
+      "largest_answer_frequency": 9
+    },
+    "finish_after_noise": {
+      "distinct_answers": 472,
+      "largest_answer_frequency": 5
+    },
+    "quoted_paths": {
+      "distinct_answers": 16,
+      "largest_answer_frequency": 60
+    },
+    "recover_script": {
+      "distinct_answers": 832,
+      "largest_answer_frequency": 2
+    },
+    "replace_stale": {
+      "distinct_answers": 12,
+      "largest_answer_frequency": 131
+    }
+  },
+  "selection": "All 5,000 proposed instances accepted; no solver-performance filtering.",
+  "scope": "New seeded instances of six existing templates, not 5,000 independent task designs."
+}

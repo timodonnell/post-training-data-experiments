@@ -1,15 +1,16 @@
 {
   "repo_id": "timodonnell/taskforge-artifact-completion",
   "repo_type": "dataset",
-  "revision": "0b28a3a924aae53659387d04b26e7a2517a4a7a3",
+  "revision": "8c031fe9f495fd251b2f25c83a8c04c0f6163542",
   "url": "https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion",
-  "release_url": "https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion/blob/0b28a3a924aae53659387d04b26e7a2517a4a7a3/release.json",
-  "release_sha256": "24edd2c86fef44a31e402abadaf8177cd7fe8823dea75bf183eae4ae04015f0c",
+  "release_url": "https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion/blob/8c031fe9f495fd251b2f25c83a8c04c0f6163542/release.json",
+  "release_sha256": "dba55396f4154051cba0c9b6096116305b2112b4464b13faa7fb5ed5dc87e91b",
   "split_counts": {
     "calibration": 6,
-    "evaluation": 60
+    "evaluation": 60,
+    "train": 5000
   },
-  "intended_use": "evaluation; no training split",
+  "intended_use": "train: RL training; calibration and evaluation: held-out diagnostics",
   "taskspec_schema_version": "0.30",
   "marin_commit": "4aab2cff9e0a7d105928ba0bdc575ee5c43c6610",
   "task_files": {
@@ -22,14 +23,20 @@
       "parquet": "data/evaluation.parquet",
       "jsonl": "taskspec/evaluation.jsonl",
       "jsonl_sha256": "620ac73f2bf04c3eab71215fbdc1bc472d379ce81f84d6ed922f1667f44bd057"
+    },
+    "train": {
+      "parquet": "data/train.parquet",
+      "jsonl": "taskspec/train.jsonl",
+      "jsonl_sha256": "7746839a650784e7644febe00093c8d2f8083adbf5d5435b898d527aac5c00b0"
     }
   },
   "independent_qc": {
-    "reference_passes": 66,
-    "negative_control_rejections": 396,
-    "uncached_fixture_regeneration_matches": 66,
+    "reference_passes": 5066,
+    "negative_control_rejections": 30396,
+    "uncached_fixture_regeneration_matches": 5066,
     "method": "Independent deterministic oracles, executed Docker reference solutions, invalid-submission controls, seeded regeneration.",
     "evidence": "metadata/validation.jsonl"
   },
-  "atlas_registration": "not performed"
+  "atlas_registration": "not performed",
+  "previous_evaluation_revision": "0b28a3a924aae53659387d04b26e7a2517a4a7a3"
 }
