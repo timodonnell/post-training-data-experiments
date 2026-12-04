@@ -1,5 +1,9 @@
 # RL data for BixBench artifact-completion failures
 
+This record covers the original release at `8c031fe9f495fd251b2f25c83a8c04c0f6163542`.
+The [diverse-description experiment](../2026-12-03-bixbench-description-diversity/README.md)
+publishes the replacement training set, its prompts and validation results.
+
 These synthetic Taskforge environments target missing answer-file submissions
 and related tool-use and stopping problems observed in Mochi's BixBench traces.
 They isolate those behaviors in small executable tasks. They contain no BixBench
@@ -9,7 +13,7 @@ The dataset keeps its published `timodonnell/taskforge-artifact-completion`
 repository ID, task IDs, and pinned data revision so existing runs remain
 reproducible. The descriptive name identifies its BixBench motivation.
 
-The current release contains **5,000 validated training environments**, plus the
+The original release contains **5,000 validated training environments**, plus the
 unchanged six calibration and 60 evaluation environments. The training set
 expands six DeepSeek-authored task generators with new seeds. It targets writing
 required answer files, executing tools correctly, recovering from mistakes, and

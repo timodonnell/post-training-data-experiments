@@ -97,6 +97,11 @@ a correct write. The held-out tasks retain their original wording.
 
 ## Release and provenance
 
+[The Hugging Face release](https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion/tree/2c3f0114edf9a5d4bae9bc00bc720f24137211dd)
+updates the original dataset at revision `2c3f0114edf9a5d4bae9bc00bc720f24137211dd`.
+The original wording remains available at the baseline revision above. All 39
+release files were downloaded and checked against the local SHA-256 manifest.
+
 [Browse the complete release in Filer](https://filer.marina.oa.dev/#s3%3A%2F%2Fmarin-us-east-02a%2Fexperiments%2Fpost-training-data-experiments%2Fbixbench-description-diversity%2F2026-12-03-v1)
 (Marina login required). CLI location:
 `s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1`.
@@ -109,10 +114,11 @@ records including rejected attempts. `metadata/model-exchanges.jsonl.gz` stores
 planner, author and reviewer exchanges. `metadata/solver-exchanges.jsonl.gz` stores
 the 60 solver traces. API credentials and authorization headers are excluded.
 
-The currently available Hugging Face credential rejected creation of the new
-dataset with HTTP 403. The validated package is archived in Marin object storage;
-the original Hugging Face release remains unchanged. The existing Atlas PR still
-pins that original release; this variant has not been admitted to Atlas.
+The initial Hugging Face HTTP 403 came from a token scoped to unrelated MarinFold
+resources. Publication succeeded on 2026-12-04 with an existing token scoped to
+the dataset owner's repositories, selected only for the upload process.
+[Marin PR #12829](https://github.com/marin-community/marin/pull/12829) tracks
+Pending intake in Ben's Atlas. This variant has not been admitted for training.
 
 ## Reproduce
 

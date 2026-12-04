@@ -3,7 +3,7 @@
   "release": "2026-12-03-v1",
   "storage_url": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1",
   "filer_url": "https://filer.marina.oa.dev/#s3%3A%2F%2Fmarin-us-east-02a%2Fexperiments%2Fpost-training-data-experiments%2Fbixbench-description-diversity%2F2026-12-03-v1",
-  "release_url": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1/release.json",
+  "release_url": "https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion/blob/2c3f0114edf9a5d4bae9bc00bc720f24137211dd/release.json",
   "release_sha256": "d648431a6e9d6de00745d46c9ec44879e41bc4a0615fc1acf65882ed22626684",
   "verified_copy_manifest": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1/.verified-copy-manifest.json",
   "verified_copy_manifest_sha256": "93133da33ec96c05beb8456fc932eb980b857b9c7fb3b600555400548f9cc057",
@@ -55,6 +55,11 @@
     "sample_correct_artifacts": 60,
     "sample_correct_artifacts_and_clean_stops": 60
   },
-  "hugging_face_publication": "Not published: current credential returned HTTP 403 on dataset creation.",
-  "atlas_registration": "Not performed. Existing Atlas PR pins the original release."
+  "hugging_face_publication": "Published 2026-12-04 as a new revision of the original dataset; original revision remains available.",
+  "atlas_registration": "Pending qualification; intake tracked in https://github.com/marin-community/marin/pull/12829.",
+  "repo_id": "timodonnell/taskforge-artifact-completion",
+  "repo_type": "dataset",
+  "revision": "2c3f0114edf9a5d4bae9bc00bc720f24137211dd",
+  "url": "https://huggingface.co/datasets/timodonnell/taskforge-artifact-completion",
+  "archive_release_url": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/2026-12-03-v1/release.json"
 }
