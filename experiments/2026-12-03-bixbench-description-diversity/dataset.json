@@ -53,7 +53,19 @@
     "review_accepted": 5000,
     "sample_solver_tasks": 60,
     "sample_correct_artifacts": 60,
-    "sample_correct_artifacts_and_clean_stops": 60
+    "sample_correct_artifacts_and_clean_stops": 60,
+    "random_sample": {
+      "count": 100,
+      "seed": 20261204,
+      "selection": "Uniform without replacement from published training JSONL order",
+      "correct_artifacts": 100,
+      "correct_artifacts_and_clean_stops": 100,
+      "overlap_with_balanced_sample": 2,
+      "distinct_training_tasks_solved_across_samples": 158,
+      "storage_url": "s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/random-100-2026-12-04",
+      "filer_url": "https://filer.marina.oa.dev/#s3%3A%2F%2Fmarin-us-east-02a%2Fexperiments%2Fpost-training-data-experiments%2Fbixbench-description-diversity%2Frandom-100-2026-12-04",
+      "summary_sha256": "66e53e68efe9b290cfe63849aca75186ac89c2b8707205774f52b69e6f0f229a"
+    }
   },
   "hugging_face_publication": "Published 2026-12-04 as a new revision of the original dataset; original revision remains available.",
   "atlas_registration": "Pending qualification; intake tracked in https://github.com/marin-community/marin/pull/12829.",

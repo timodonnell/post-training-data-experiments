@@ -23,7 +23,9 @@ response and checked every executable contract against the original TaskSpec.
 Independent answer checks passed on all 5,000 fixtures. DeepSeek then solved a
 fixed, balanced sample of **60/60** rewritten training tasks in the real shell-agent
 harness, saving the correct artifact and stopping normally on all 60. This is
-sampled solvability evidence; neither model has solved all 5,000 rewrites, and
+sampled solvability evidence. A subsequent uniform random sample also passed
+**100/100**, with correct artifacts and clean stops (details below). Neither
+model has solved all 5,000 rewrites, and
 no RL training or BixBench transfer evaluation has run.
 
 ## Method and authorship
@@ -80,7 +82,7 @@ some common wording.
 independent answers and exact model authorship. It reuses the baseline's full
 Docker reference evidence because those executable components are unchanged;
 it does not claim 5,000 new Docker solver runs.
-[evaluate_sample.py](evaluate_sample.py) runs DeepSeek on the first 60 tasks in
+The initial [evaluate_sample.py](evaluate_sample.py) run used the first 60 tasks in
 a family-interleaved order with ten per family. `source_tasks()` sorts family
 names and shuffles each family with Python `random.Random(20261203)`, using the
 pinned Parquet input order. The sample was chosen without filtering on solver
@@ -94,6 +96,40 @@ Use it as a replacement training set; combining both releases does not yield
 10,000 independent problems. The six computational templates and small answer
 spaces remain. Artifact reward still does not penalize continued looping after
 a correct write. The held-out tasks retain their original wording.
+
+## Random 100-task validation — 2026-12-04
+
+DeepSeek V4.1 Flash solved **100/100** uniformly sampled training tasks, saved the
+correct answer artifact and stopped normally in every attempt. The sample was
+chosen before execution with `random.Random(20261204).sample(population, 100)`
+over the published `taskspec/train.jsonl` order, without replacement. The input
+SHA-256 was `0a93ddafb4c942bf52dae25a21c63c38a4760d9df4027a6a6d502e3852f90897`.
+All 100 attempts were fresh; two selected tasks overlap the earlier balanced
+60-task sample. Across both samples, 158 distinct training tasks have now been
+solved by DeepSeek.
+
+| Family | Correct artifact and clean stop |
+| --- | ---: |
+| Deliver an existing result | 16/16 |
+| Filtered aggregation | 8/8 |
+| Finish despite optional diagnostics | 21/21 |
+| Quoted paths | 20/20 |
+| Recover a script | 16/16 |
+| Replace stale output | 19/19 |
+| Total | 100/100 |
+
+The solver was `deepseek/deepseek-v4.1-flash-1017` through OpenRouter, with the
+same frozen RolloutEngine shell harness and task graders as the earlier run:
+temperature 0, reasoning enabled, 16 turns, a 16,384-token output budget and a
+420-second attempt timeout. Eight attempts ran concurrently. No failures were
+retried or excluded. OpenRouter reported $0.05225 in model usage.
+
+[Browse selection, configuration, scores and full traces in Filer](https://filer.marina.oa.dev/#s3%3A%2F%2Fmarin-us-east-02a%2Fexperiments%2Fpost-training-data-experiments%2Fbixbench-description-diversity%2Frandom-100-2026-12-04)
+(Marina login required). CLI location: `s3://marin-us-east-02a/experiments/post-training-data-experiments/bixbench-description-diversity/random-100-2026-12-04`.
+The archive contains six checksum-verified files, including `selection-100.json`,
+`solver-validation-100.json` and `traces.jsonl.gz`. This supports sampled
+solvability of the rewritten training set; it does not prove that all 5,000
+instructions are unambiguous or measure RL gains on BixBench.
 
 ## Release and provenance
 
@@ -148,6 +184,15 @@ uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/package.py"
   --output "$EXPERIMENT_DIR/release"
 uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/evaluate_sample.py" \
   --release "$EXPERIMENT_DIR/release" --limit 60 --concurrency 8
+# Uniform random validation uses the exact published wording, independent of regeneration.
+hf download timodonnell/taskforge-artifact-completion --type dataset \
+  --revision 2c3f0114edf9a5d4bae9bc00bc720f24137211dd \
+  --local-dir "$EXPERIMENT_DIR/download/20261204"
+sha256sum "$EXPERIMENT_DIR/download/20261204/taskspec/train.jsonl"
+# Expected: 0a93ddafb4c942bf52dae25a21c63c38a4760d9df4027a6a6d502e3852f90897
+uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/evaluate_sample.py" \
+  --release "$EXPERIMENT_DIR/download/20261204" --limit 100 --seed 20261204 --concurrency 8 \
+  --output-root "$EXPERIMENT_DIR/run/random-100-20261204"
 uv run --project "$MARIN_CHECKOUT" --no-sync python "$EXPERIMENT_DIR/provenance.py" \
   "$EXPERIMENT_DIR/release"
 ```
